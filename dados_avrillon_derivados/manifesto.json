@@ -1,0 +1,516 @@
+{
+  "version": "1.1.0",
+  "created_utc": "2026-10-22T13:06:32.263758+00:00",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.0",
+  "data_folder": "dados_Avrillon_2024",
+  "files": [
+    {
+      "name": "S11_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 109611168
+    },
+    {
+      "name": "S11_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 126912553
+    },
+    {
+      "name": "S11_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 158595030
+    },
+    {
+      "name": "S11_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 165126071
+    },
+    {
+      "name": "S11_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 125581885
+    },
+    {
+      "name": "S11_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 115748956
+    },
+    {
+      "name": "S11_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 135348385
+    },
+    {
+      "name": "S11_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 122644182
+    },
+    {
+      "name": "S12_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 140627291
+    },
+    {
+      "name": "S12_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 204367445
+    },
+    {
+      "name": "S12_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 202189587
+    },
+    {
+      "name": "S12_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 191987023
+    },
+    {
+      "name": "S12_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 146032187
+    },
+    {
+      "name": "S12_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 124484287
+    },
+    {
+      "name": "S12_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 127102181
+    },
+    {
+      "name": "S12_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 115000255
+    },
+    {
+      "name": "S13_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 160757082
+    },
+    {
+      "name": "S13_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 178360493
+    },
+    {
+      "name": "S13_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 169811358
+    },
+    {
+      "name": "S13_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 177055219
+    },
+    {
+      "name": "S13_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 123632511
+    },
+    {
+      "name": "S13_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 136934012
+    },
+    {
+      "name": "S13_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 139214115
+    },
+    {
+      "name": "S13_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 138087553
+    },
+    {
+      "name": "S14_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 167681406
+    },
+    {
+      "name": "S14_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 188026689
+    },
+    {
+      "name": "S14_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 189168043
+    },
+    {
+      "name": "S14_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 142988359
+    },
+    {
+      "name": "S14_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 107980316
+    },
+    {
+      "name": "S14_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 106951315
+    },
+    {
+      "name": "S14_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 127002625
+    },
+    {
+      "name": "S14_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 101486506
+    },
+    {
+      "name": "S15_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 85881688
+    },
+    {
+      "name": "S15_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 87858705
+    },
+    {
+      "name": "S15_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 79157132
+    },
+    {
+      "name": "S15_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 73276715
+    },
+    {
+      "name": "S15_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 80898581
+    },
+    {
+      "name": "S16_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 62408512
+    },
+    {
+      "name": "S16_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 71737528
+    },
+    {
+      "name": "S16_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 73343559
+    },
+    {
+      "name": "S16_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 80432227
+    },
+    {
+      "name": "S16_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 59602949
+    },
+    {
+      "name": "S16_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 65594129
+    },
+    {
+      "name": "S16_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 68348507
+    },
+    {
+      "name": "S17_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 98541508
+    },
+    {
+      "name": "S17_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 114030195
+    },
+    {
+      "name": "S17_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 157363295
+    },
+    {
+      "name": "S17_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 145186079
+    },
+    {
+      "name": "S17_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 112907710
+    },
+    {
+      "name": "S17_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 132082385
+    },
+    {
+      "name": "S17_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 144727915
+    },
+    {
+      "name": "S17_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 128534342
+    },
+    {
+      "name": "S18_10_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 121873322
+    },
+    {
+      "name": "S18_20_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 141692487
+    },
+    {
+      "name": "S18_30_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 132962350
+    },
+    {
+      "name": "S18_40_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 104169126
+    },
+    {
+      "name": "S18_50_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 81168116
+    },
+    {
+      "name": "S18_60_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 76035518
+    },
+    {
+      "name": "S18_70_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 80725944
+    },
+    {
+      "name": "S18_80_KE.otb+_decomp.mat_edited.mat",
+      "bytes": 84610369
+    },
+    {
+      "name": "S1_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 134244941
+    },
+    {
+      "name": "S1_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 163369193
+    },
+    {
+      "name": "S1_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 203865079
+    },
+    {
+      "name": "S1_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 206682515
+    },
+    {
+      "name": "S1_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 188424495
+    },
+    {
+      "name": "S1_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 232769516
+    },
+    {
+      "name": "S1_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 193948017
+    },
+    {
+      "name": "S1_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 190690259
+    },
+    {
+      "name": "S2_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 138495994
+    },
+    {
+      "name": "S2_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 172855541
+    },
+    {
+      "name": "S2_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 236247834
+    },
+    {
+      "name": "S2_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 231423462
+    },
+    {
+      "name": "S2_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 225269789
+    },
+    {
+      "name": "S2_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 231537064
+    },
+    {
+      "name": "S2_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 218399081
+    },
+    {
+      "name": "S2_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 209686059
+    },
+    {
+      "name": "S3_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 89768648
+    },
+    {
+      "name": "S3_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 101007340
+    },
+    {
+      "name": "S3_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 138405892
+    },
+    {
+      "name": "S3_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 113119930
+    },
+    {
+      "name": "S3_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 109379421
+    },
+    {
+      "name": "S3_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 119773601
+    },
+    {
+      "name": "S3_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 107309511
+    },
+    {
+      "name": "S3_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 90930116
+    },
+    {
+      "name": "S4_10_DF.otb+_decomp_edited.mat",
+      "bytes": 72486626
+    },
+    {
+      "name": "S4_20_DF.otb+_decomp_edited.mat",
+      "bytes": 90820043
+    },
+    {
+      "name": "S4_30_DF.otb+_decomp_edited.mat",
+      "bytes": 98228713
+    },
+    {
+      "name": "S4_40_DF.otb+_decomp_edited.mat",
+      "bytes": 115527475
+    },
+    {
+      "name": "S4_50_DF.otb+_decomp_edited.mat",
+      "bytes": 99589552
+    },
+    {
+      "name": "S4_60_DF.otb+_decomp_edited.mat",
+      "bytes": 91800265
+    },
+    {
+      "name": "S4_70_DF.otb+_decomp_edited.mat",
+      "bytes": 93365606
+    },
+    {
+      "name": "S4_80_DF.otb+_decomp_edited.mat",
+      "bytes": 113153429
+    },
+    {
+      "name": "S5_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 66131494
+    },
+    {
+      "name": "S5_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 84358320
+    },
+    {
+      "name": "S5_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 105986198
+    },
+    {
+      "name": "S5_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 126116779
+    },
+    {
+      "name": "S5_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 119738117
+    },
+    {
+      "name": "S5_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 136192292
+    },
+    {
+      "name": "S5_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 124381797
+    },
+    {
+      "name": "S5_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 146574246
+    },
+    {
+      "name": "S6_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 101375093
+    },
+    {
+      "name": "S6_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 106821702
+    },
+    {
+      "name": "S6_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 106468481
+    },
+    {
+      "name": "S6_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 118154218
+    },
+    {
+      "name": "S6_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 104149390
+    },
+    {
+      "name": "S6_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 119205657
+    },
+    {
+      "name": "S6_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 102388735
+    },
+    {
+      "name": "S6_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 125460789
+    },
+    {
+      "name": "S7_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 83702271
+    },
+    {
+      "name": "S7_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 114827425
+    },
+    {
+      "name": "S7_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 132180653
+    },
+    {
+      "name": "S7_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 150659801
+    },
+    {
+      "name": "S7_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 149519271
+    },
+    {
+      "name": "S7_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 148582414
+    },
+    {
+      "name": "S7_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 131461271
+    },
+    {
+      "name": "S7_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 153188528
+    },
+    {
+      "name": "S8_10_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 79873743
+    },
+    {
+      "name": "S8_20_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 88552275
+    },
+    {
+      "name": "S8_30_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 108575142
+    },
+    {
+      "name": "S8_40_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 125667365
+    },
+    {
+      "name": "S8_50_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 102692484
+    },
+    {
+      "name": "S8_60_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 108779782
+    },
+    {
+      "name": "S8_70_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 114648428
+    },
+    {
+      "name": "S8_80_DF.otb+_decomp.mat_edited.mat",
+      "bytes": 116642333
+    }
+  ],
+  "errors": 3,
+  "criteria": {
+    "dup_frac": 0.3,
+    "dup_tol_s": 0.0005,
+    "gap_rec_s": 1.0,
+    "gap_des_s": 1.5,
+    "hann_s": 2.0,
+    "plateau_margin_s": 2.0,
+    "pause_s": 0.4
+  }
+}

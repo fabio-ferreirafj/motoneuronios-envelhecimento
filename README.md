@@ -1,5 +1,14 @@
 # Perda de PIC e reorganização da entrada em um pool de motoneurônios envelhecido
 
+![Esquema do modelo](fig1_esquema.png)
+
+**Resumo.** ESCREVA AQUI 3–4 LINHAS COM AS SUAS PALAVRAS
+
+**Autor:** Fábio Ferreira de Freitas Júnior, UNICAMP · [LinkedIn](COLE AQUI O LINK DO SEU PERFIL)  
+**Contexto:** projeto da disciplina IA755, UNICAMP, 2026. Não revisado por pares.
+
+---
+
 Código, resultados e figuras do projeto da disciplina IA755 (UNICAMP): um pool de 20 motoneurônios do modelo de
 Powers & Heckman (2015), calibrado nas unidades motoras do vasto lateral de adultos jovens (Avrillon et al., 2024)
 e comparado com jovens e idosos de Guo et al. (2024).

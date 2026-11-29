@@ -1,10 +1,10 @@
 # Perda de PIC e reorganização da entrada em um pool de motoneurônios envelhecido
 
-![Esquema do modelo](fig1_esquema.png)
+![Esquema do modelo](imagens/fig1_esquema.png)
 
-**Resumo.** ESCREVA AQUI 3–4 LINHAS COM AS SUAS PALAVRAS
+**Resumo.** O ΔF, estimado por pares de unidades motoras, é menor em idosos e costuma ser lido como perda de corrente persistente de entrada (PIC). Testamos se a perda de PIC explica a queda do ΔF e o que explica o pico preservado. Com perda de 14% da PIC e reorganização parcial, o modelo obteve ΔF de −1,12 pps (Guo: −1,25) e pico de −0,62 pps (Guo: −0,28). A perda de PIC é suficiente para explicar a queda do ΔF e a reorganização da entrada pode conciliar os estudos quanto ao pico.
 
-**Autor:** Fábio Ferreira de Freitas Júnior, UNICAMP · [LinkedIn](COLE AQUI O LINK DO SEU PERFIL)  
+**Autor:** Fábio Ferreira de Freitas Júnior, UNICAMP · [LinkedIn](www.linkedin.com/in/fábio-ferreira-4b923a25a)  
 **Contexto:** projeto da disciplina IA755, UNICAMP, 2026. Não revisado por pares.
 
 ---
